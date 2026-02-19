@@ -1,0 +1,22 @@
+[0.172s] Invoking command in '/home/ws/build/quadruped_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_sim -- -j8 -l8
+[0.330s] Invoked command in '/home/ws/build/quadruped_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_sim -- -j8 -l8
+[0.333s] Invoking command in '/home/ws/build/quadruped_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_sim
+[0.351s] -- Install configuration: "Release"
+[0.351s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/launch
+[0.353s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/launch/gazebo_sim.launch.py
+[0.354s] -- Up-to-date: /home/ws/install/quadruped_sim/share/ament_index/resource_index/package_run_dependencies/quadruped_sim
+[0.354s] -- Up-to-date: /home/ws/install/quadruped_sim/share/ament_index/resource_index/parent_prefix_path/quadruped_sim
+[0.355s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/environment/ament_prefix_path.sh
+[0.356s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/environment/ament_prefix_path.dsv
+[0.356s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/environment/path.sh
+[0.357s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/environment/path.dsv
+[0.357s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/local_setup.bash
+[0.358s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/local_setup.sh
+[0.358s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/local_setup.zsh
+[0.359s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/local_setup.dsv
+[0.359s] -- Installing: /home/ws/install/quadruped_sim/share/quadruped_sim/package.dsv
+[0.365s] -- Up-to-date: /home/ws/install/quadruped_sim/share/ament_index/resource_index/packages/quadruped_sim
+[0.366s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/cmake/quadruped_simConfig.cmake
+[0.366s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/cmake/quadruped_simConfig-version.cmake
+[0.366s] -- Up-to-date: /home/ws/install/quadruped_sim/share/quadruped_sim/package.xml
+[0.374s] Invoked command in '/home/ws/build/quadruped_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_sim

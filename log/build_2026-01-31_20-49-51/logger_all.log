@@ -1,0 +1,1091 @@
+[0.274s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-skip', 'bno08x_driver', '--packages-skip', 'quadruped_mpc', '--cmake-args', '-DCMAKE_BUILD_TYPE=Release']
+[0.274s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=['quadruped_mpc'], packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DCMAKE_BUILD_TYPE=Release'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb9f5cd70>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb9f5ca70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb9f5ca70>>, mixin_verb=('build',))
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.364s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.365s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.365s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ws'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['ignore', 'ignore_ament_install']
+[0.421s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'ignore'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'ignore_ament_install'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['colcon_pkg']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'colcon_pkg'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['colcon_meta']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'colcon_meta'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['ros']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'ros'
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['cmake', 'python']
+[0.422s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'cmake'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'python'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extensions ['python_setup_py']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags) by extension 'python_setup_py'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['ignore', 'ignore_ament_install']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'ignore_ament_install'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['colcon_pkg']
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'ros'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['cmake', 'python']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'cmake'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'python'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extensions ['python_setup_py']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/basic_imu_test) by extension 'python_setup_py'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'colcon_pkg'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['colcon_meta']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'colcon_meta'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['ros']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'ros'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['cmake', 'python']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'cmake'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'python'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extensions ['python_setup_py']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/clean_imu) by extension 'python_setup_py'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['ignore', 'ignore_ament_install']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'ignore'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'ignore_ament_install'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['colcon_pkg']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'colcon_pkg'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['colcon_meta']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'colcon_meta'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['ros']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'ros'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['cmake', 'python']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'cmake'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'python'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extensions ['python_setup_py']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing) by extension 'python_setup_py'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['ignore', 'ignore_ament_install']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'ignore'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'ignore_ament_install'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['colcon_pkg']
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'colcon_pkg'
+[0.428s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['colcon_meta']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'colcon_meta'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['ros']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'ros'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['cmake', 'python']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'cmake'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'python'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extensions ['python_setup_py']
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/impulse_standing2) by extension 'python_setup_py'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'ignore'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'ignore_ament_install'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['colcon_pkg']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'colcon_pkg'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['colcon_meta']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'colcon_meta'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['ros']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'ros'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['cmake', 'python']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'cmake'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'python'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extensions ['python_setup_py']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/motor_imu) by extension 'python_setup_py'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'ignore'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'ignore_ament_install'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['colcon_pkg']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'colcon_pkg'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['colcon_meta']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'colcon_meta'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['ros']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'ros'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['cmake', 'python']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'cmake'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'python'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extensions ['python_setup_py']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(bags/rosbag2_2025_06_04-19_30_09) by extension 'python_setup_py'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['ignore', 'ignore_ament_install']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'ignore'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'ignore_ament_install'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['colcon_pkg']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'colcon_pkg'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['colcon_meta']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'colcon_meta'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['ros']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'ros'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['cmake', 'python']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'cmake'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'python'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extensions ['python_setup_py']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(bags/static_imu_test) by extension 'python_setup_py'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extension 'colcon_meta'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extensions ['ros']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x_ros2_driver) by extension 'ros'
+[0.445s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bno08x_ros2_driver' with type 'ros.ament_cmake' and name 'bno08x_driver'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extension 'ignore'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_hardware_interface) by extension 'ros'
+[0.448s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_hardware_interface' with type 'ros.ament_cmake' and name 'imu_hardware_interface'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extension 'ignore'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extension 'ignore_ament_install'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extensions ['colcon_pkg']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extension 'colcon_pkg'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extensions ['colcon_meta']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extension 'colcon_meta'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extensions ['ros']
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetson_interface) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/jetson_interface' with type 'ros.ament_cmake' and name 'jetson_interface'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ros'
+[0.451s] DEBUG:colcon.colcon_core.package_identification:Package 'src/py_pubsub' with type 'ros.ament_python' and name 'py_pubsub'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extension 'ignore_ament_install'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extensions ['colcon_pkg']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extension 'colcon_pkg'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extensions ['colcon_meta']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extension 'colcon_meta'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extensions ['ros']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_bringup) by extension 'ros'
+[0.453s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_bringup' with type 'ros.ament_cmake' and name 'quadruped_bringup'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_hardware) by extension 'ros'
+[0.455s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_hardware' with type 'ros.ament_cmake' and name 'quadruped_hardware'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extensions ['ignore', 'ignore_ament_install']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extension 'ignore'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extension 'ignore_ament_install'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_mpc) by extension 'ros'
+[0.457s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_mpc' with type 'ros.ament_cmake' and name 'quadruped_mpc'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_msgs) by extension 'ros'
+[0.459s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_msgs' with type 'ros.ament_cmake' and name 'quadruped_msgs'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extension 'ignore'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extension 'ignore_ament_install'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extensions ['colcon_pkg']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extension 'colcon_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extensions ['colcon_meta']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extension 'colcon_meta'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extensions ['ros']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_sim) by extension 'ros'
+[0.461s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_sim' with type 'ros.ament_cmake' and name 'quadruped_sim'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extension 'ignore'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extension 'ignore_ament_install'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extensions ['colcon_pkg']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extension 'colcon_pkg'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extensions ['colcon_meta']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extension 'colcon_meta'
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extensions ['ros']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_urdf) by extension 'ros'
+[0.463s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_urdf' with type 'ros.ament_cmake' and name 'quadruped_urdf'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extension 'ignore'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extension 'ignore_ament_install'
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extensions ['colcon_pkg']
+[0.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extension 'colcon_pkg'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extensions ['colcon_meta']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extension 'colcon_meta'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extensions ['ros']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_utils) by extension 'ros'
+[0.465s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_utils' with type 'ros.ament_cmake' and name 'quadruped_utils'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extension 'ignore_ament_install'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extensions ['colcon_pkg']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extension 'colcon_pkg'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extensions ['colcon_meta']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extension 'colcon_meta'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extensions ['ros']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/rl12dof_urdf_description) by extension 'ros'
+[0.467s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rl12dof_urdf_description' with type 'ros.ament_cmake' and name 'rl12dof_urdf_description'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['ignore', 'ignore_ament_install']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'ignore'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'ignore_ament_install'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['colcon_pkg']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'colcon_pkg'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['colcon_meta']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'colcon_meta'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['ros']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'ros'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['cmake', 'python']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'cmake'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'python'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extensions ['python_setup_py']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh) by extension 'python_setup_py'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'ignore'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'ignore_ament_install'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['colcon_pkg']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'colcon_pkg'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['colcon_meta']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'colcon_meta'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['ros']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'ros'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['cmake', 'python']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'cmake'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'python'
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extensions ['python_setup_py']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/docs) by extension 'python_setup_py'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extension 'ignore'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extension 'ignore_ament_install'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extensions ['colcon_pkg']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extension 'colcon_pkg'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extensions ['colcon_meta']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extension 'colcon_meta'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extensions ['ros']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/rmw_zenoh_cpp) by extension 'ros'
+[0.473s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmw_zenoh/rmw_zenoh_cpp' with type 'ros.ament_cmake' and name 'rmw_zenoh_cpp'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extensions ['ignore', 'ignore_ament_install']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extension 'ignore'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extension 'ignore_ament_install'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extensions ['colcon_pkg']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extension 'colcon_pkg'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extensions ['colcon_meta']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extension 'colcon_meta'
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extensions ['ros']
+[0.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmw_zenoh/zenoh_cpp_vendor) by extension 'ros'
+[0.475s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmw_zenoh/zenoh_cpp_vendor' with type 'ros.ament_cmake' and name 'zenoh_cpp_vendor'
+[0.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.515s] INFO:colcon.colcon_core.package_selection:Skipping package 'quadruped_mpc' in 'src/quadruped_mpc'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_target' from command line to 'None'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.516s] DEBUG:colcon.colcon_core.verb:Building package 'bno08x_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/bno08x_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/bno08x_driver', 'merge_install': False, 'path': '/home/ws/src/bno08x_ros2_driver', 'symlink_install': False, 'test_result_base': None}
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_target' from command line to 'None'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.517s] Level 5:colcon.colcon_core.verb:set package 'imu_hardware_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.517s] DEBUG:colcon.colcon_core.verb:Building package 'imu_hardware_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/imu_hardware_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/imu_hardware_interface', 'merge_install': False, 'path': '/home/ws/src/imu_hardware_interface', 'symlink_install': False, 'test_result_base': None}
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_target' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'jetson_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.518s] DEBUG:colcon.colcon_core.verb:Building package 'jetson_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/jetson_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/jetson_interface', 'merge_install': False, 'path': '/home/ws/src/jetson_interface', 'symlink_install': False, 'test_result_base': None}
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.519s] DEBUG:colcon.colcon_core.verb:Building package 'py_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/py_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/py_pubsub', 'merge_install': False, 'path': '/home/ws/src/py_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_target' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'quadruped_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.520s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_bringup', 'merge_install': False, 'path': '/home/ws/src/quadruped_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_target' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'quadruped_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.521s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_hardware', 'merge_install': False, 'path': '/home/ws/src/quadruped_hardware', 'symlink_install': False, 'test_result_base': None}
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_target' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'quadruped_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.522s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_msgs', 'merge_install': False, 'path': '/home/ws/src/quadruped_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_target' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.523s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_sim', 'merge_install': False, 'path': '/home/ws/src/quadruped_sim', 'symlink_install': False, 'test_result_base': None}
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.523s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_urdf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_urdf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_urdf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_urdf', 'merge_install': False, 'path': '/home/ws/src/quadruped_urdf', 'symlink_install': False, 'test_result_base': None}
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'quadruped_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.525s] DEBUG:colcon.colcon_core.verb:Building package 'quadruped_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/quadruped_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/quadruped_utils', 'merge_install': False, 'path': '/home/ws/src/quadruped_utils', 'symlink_install': False, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'rl12dof_urdf_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.526s] DEBUG:colcon.colcon_core.verb:Building package 'rl12dof_urdf_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/rl12dof_urdf_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/rl12dof_urdf_description', 'merge_install': False, 'path': '/home/ws/src/rl12dof_urdf_description', 'symlink_install': False, 'test_result_base': None}
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_target' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_clean_first' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'cmake_force_configure' from command line to 'False'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'ament_cmake_args' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.526s] Level 5:colcon.colcon_core.verb:set package 'zenoh_cpp_vendor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.526s] DEBUG:colcon.colcon_core.verb:Building package 'zenoh_cpp_vendor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/zenoh_cpp_vendor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/zenoh_cpp_vendor', 'merge_install': False, 'path': '/home/ws/src/rmw_zenoh/zenoh_cpp_vendor', 'symlink_install': False, 'test_result_base': None}
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_target' from command line to 'None'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.527s] Level 5:colcon.colcon_core.verb:set package 'rmw_zenoh_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.527s] DEBUG:colcon.colcon_core.verb:Building package 'rmw_zenoh_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ws/build/rmw_zenoh_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ws/install/rmw_zenoh_cpp', 'merge_install': False, 'path': '/home/ws/src/rmw_zenoh/rmw_zenoh_cpp', 'symlink_install': False, 'test_result_base': None}
+[0.527s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.529s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.530s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/rmw_zenoh/zenoh_cpp_vendor' with build type 'ament_cmake'
+[0.530s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/rmw_zenoh/zenoh_cpp_vendor'
+[0.536s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.537s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.537s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.546s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/bno08x_ros2_driver' with build type 'ament_cmake'
+[0.546s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/bno08x_ros2_driver'
+[0.546s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.547s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.552s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/imu_hardware_interface' with build type 'ament_cmake'
+[0.552s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/imu_hardware_interface'
+[0.552s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.553s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.558s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/jetson_interface' with build type 'ament_cmake'
+[0.558s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/jetson_interface'
+[0.558s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.558s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.563s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ws/src/py_pubsub' with build type 'ament_python'
+[0.563s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'ament_prefix_path')
+[0.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.ps1'
+[0.565s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.dsv'
+[0.566s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.sh'
+[0.568s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.568s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.573s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_bringup' with build type 'ament_cmake'
+[0.573s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_bringup'
+[0.573s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.574s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.581s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_hardware' with build type 'ament_cmake'
+[0.581s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_hardware'
+[0.582s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.582s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.587s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_msgs' with build type 'ament_cmake'
+[0.587s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_msgs'
+[0.588s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.588s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/zenoh_cpp_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/zenoh_cpp_vendor -- -j8 -l8
+[0.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/bno08x_driver -- -j8 -l8
+[0.619s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/imu_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/imu_hardware_interface -- -j8 -l8
+[0.620s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/jetson_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/jetson_interface -- -j8 -l8
+[1.111s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ws/src/py_pubsub'
+[1.111s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.111s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.122s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_bringup -- -j8 -l8
+[1.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_hardware -- -j8 -l8
+[1.154s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/zenoh_cpp_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/zenoh_cpp_vendor -- -j8 -l8
+[1.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/zenoh_cpp_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/zenoh_cpp_vendor
+[1.178s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/bno08x_driver -- -j8 -l8
+[1.179s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/bno08x_driver
+[1.181s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/imu_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/imu_hardware_interface -- -j8 -l8
+[1.181s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/imu_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/imu_hardware_interface
+[1.195s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/jetson_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/jetson_interface -- -j8 -l8
+[1.198s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/jetson_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/jetson_interface
+[1.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_msgs -- -j8 -l8
+[1.313s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_bringup -- -j8 -l8
+[1.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_bringup
+[1.317s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bno08x_driver)
+[1.319s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/bno08x_driver
+[1.324s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver' for CMake module files
+[1.325s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver' for CMake config files
+[1.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('bno08x_driver', 'cmake_prefix_path')
+[1.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.ps1'
+[1.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.dsv'
+[1.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.sh'
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/bin'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib/pkgconfig/bno08x_driver.pc'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib/python3.12/site-packages'
+[1.333s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/bin'
+[1.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.ps1'
+[1.339s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/bno08x_driver/share/bno08x_driver/package.dsv'
+[1.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.sh'
+[1.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.bash'
+[1.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.zsh'
+[1.348s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/bno08x_driver/share/colcon-core/packages/bno08x_driver)
+[1.349s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bno08x_driver)
+[1.350s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver' for CMake module files
+[1.351s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver' for CMake config files
+[1.351s] Level 1:colcon.colcon_core.shell:create_environment_hook('bno08x_driver', 'cmake_prefix_path')
+[1.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.ps1'
+[1.352s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.dsv'
+[1.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.sh'
+[1.354s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib'
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/bin'
+[1.356s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib/pkgconfig/bno08x_driver.pc'
+[1.356s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/lib/python3.12/site-packages'
+[1.357s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/bno08x_driver/bin'
+[1.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.ps1'
+[1.359s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/bno08x_driver/share/bno08x_driver/package.dsv'
+[1.361s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.sh'
+[1.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.bash'
+[1.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/bno08x_driver/share/bno08x_driver/package.zsh'
+[1.370s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/bno08x_driver/share/colcon-core/packages/bno08x_driver)
+[1.371s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_hardware_interface)
+[1.372s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface' for CMake module files
+[1.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/imu_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/imu_hardware_interface
+[1.375s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface' for CMake config files
+[1.376s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hardware_interface', 'cmake_prefix_path')
+[1.376s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.ps1'
+[1.377s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.dsv'
+[1.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.sh'
+[1.379s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib'
+[1.379s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hardware_interface', 'ld_library_path_lib')
+[1.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.ps1'
+[1.380s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.dsv'
+[1.381s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.sh'
+[1.382s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/bin'
+[1.382s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib/pkgconfig/imu_hardware_interface.pc'
+[1.383s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib/python3.12/site-packages'
+[1.383s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/bin'
+[1.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.ps1'
+[1.385s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.dsv'
+[1.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.sh'
+[1.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.bash'
+[1.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.zsh'
+[1.388s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/imu_hardware_interface/share/colcon-core/packages/imu_hardware_interface)
+[1.389s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_hardware_interface)
+[1.389s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface' for CMake module files
+[1.391s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface' for CMake config files
+[1.391s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hardware_interface', 'cmake_prefix_path')
+[1.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.ps1'
+[1.392s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.dsv'
+[1.393s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/cmake_prefix_path.sh'
+[1.394s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib'
+[1.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hardware_interface', 'ld_library_path_lib')
+[1.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.ps1'
+[1.396s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.dsv'
+[1.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/hook/ld_library_path_lib.sh'
+[1.397s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/bin'
+[1.397s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib/pkgconfig/imu_hardware_interface.pc'
+[1.398s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/lib/python3.12/site-packages'
+[1.398s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/imu_hardware_interface/bin'
+[1.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.ps1'
+[1.400s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.dsv'
+[1.401s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.sh'
+[1.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.bash'
+[1.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/imu_hardware_interface/share/imu_hardware_interface/package.zsh'
+[1.404s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/imu_hardware_interface/share/colcon-core/packages/imu_hardware_interface)
+[1.408s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_sim' with build type 'ament_cmake'
+[1.409s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_sim'
+[1.409s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.411s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.418s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_urdf' with build type 'ament_cmake'
+[1.419s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_urdf'
+[1.419s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.419s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.425s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(zenoh_cpp_vendor)
+[1.425s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/zenoh_cpp_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/zenoh_cpp_vendor
+[1.426s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor' for CMake module files
+[1.427s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor' for CMake config files
+[1.427s] Level 1:colcon.colcon_core.shell:create_environment_hook('zenoh_cpp_vendor', 'cmake_prefix_path')
+[1.428s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.ps1'
+[1.429s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.dsv'
+[1.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.sh'
+[1.431s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/bin'
+[1.431s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/lib/pkgconfig/zenoh_cpp_vendor.pc'
+[1.432s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/lib/python3.12/site-packages'
+[1.432s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/bin'
+[1.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.ps1'
+[1.433s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.dsv'
+[1.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.sh'
+[1.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.bash'
+[1.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.zsh'
+[1.437s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/zenoh_cpp_vendor/share/colcon-core/packages/zenoh_cpp_vendor)
+[1.438s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(zenoh_cpp_vendor)
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor' for CMake module files
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor' for CMake config files
+[1.440s] Level 1:colcon.colcon_core.shell:create_environment_hook('zenoh_cpp_vendor', 'cmake_prefix_path')
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.ps1'
+[1.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.dsv'
+[1.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/hook/cmake_prefix_path.sh'
+[1.443s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/bin'
+[1.443s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/lib/pkgconfig/zenoh_cpp_vendor.pc'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/lib/python3.12/site-packages'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/zenoh_cpp_vendor/bin'
+[1.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.ps1'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.dsv'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.sh'
+[1.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.bash'
+[1.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/zenoh_cpp_vendor/share/zenoh_cpp_vendor/package.zsh'
+[1.449s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/zenoh_cpp_vendor/share/colcon-core/packages/zenoh_cpp_vendor)
+[1.450s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(jetson_interface)
+[1.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/jetson_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/jetson_interface
+[1.451s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface' for CMake module files
+[1.453s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface' for CMake config files
+[1.453s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetson_interface', 'cmake_prefix_path')
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.ps1'
+[1.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.dsv'
+[1.457s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.sh'
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib'
+[1.460s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetson_interface', 'ld_library_path_lib')
+[1.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.ps1'
+[1.462s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.dsv'
+[1.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.sh'
+[1.465s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/bin'
+[1.465s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib/pkgconfig/jetson_interface.pc'
+[1.465s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib/python3.12/site-packages'
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/bin'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.ps1'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/jetson_interface/share/jetson_interface/package.dsv'
+[1.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.sh'
+[1.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.bash'
+[1.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.zsh'
+[1.475s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/jetson_interface/share/colcon-core/packages/jetson_interface)
+[1.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(jetson_interface)
+[1.476s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface' for CMake module files
+[1.478s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface' for CMake config files
+[1.478s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetson_interface', 'cmake_prefix_path')
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.ps1'
+[1.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.dsv'
+[1.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/cmake_prefix_path.sh'
+[1.483s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib'
+[1.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetson_interface', 'ld_library_path_lib')
+[1.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.ps1'
+[1.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.dsv'
+[1.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/jetson_interface/share/jetson_interface/hook/ld_library_path_lib.sh'
+[1.488s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/bin'
+[1.488s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib/pkgconfig/jetson_interface.pc'
+[1.489s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/lib/python3.12/site-packages'
+[1.490s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/jetson_interface/bin'
+[1.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.ps1'
+[1.492s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/jetson_interface/share/jetson_interface/package.dsv'
+[1.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.sh'
+[1.495s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.bash'
+[1.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/jetson_interface/share/jetson_interface/package.zsh'
+[1.498s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/jetson_interface/share/colcon-core/packages/jetson_interface)
+[1.501s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/quadruped_utils' with build type 'ament_cmake'
+[1.502s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/quadruped_utils'
+[1.502s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.502s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.511s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/rl12dof_urdf_description' with build type 'ament_cmake'
+[1.511s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/rl12dof_urdf_description'
+[1.512s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.512s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.517s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_bringup)
+[1.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_bringup
+[1.518s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup' for CMake module files
+[1.520s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup' for CMake config files
+[1.520s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_bringup', 'cmake_prefix_path')
+[1.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.ps1'
+[1.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.dsv'
+[1.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.sh'
+[1.529s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/bin'
+[1.529s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/lib/pkgconfig/quadruped_bringup.pc'
+[1.529s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/lib/python3.12/site-packages'
+[1.530s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/bin'
+[1.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.ps1'
+[1.532s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.dsv'
+[1.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.sh'
+[1.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.bash'
+[1.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.zsh'
+[1.535s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_bringup/share/colcon-core/packages/quadruped_bringup)
+[1.536s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_bringup)
+[1.536s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup' for CMake module files
+[1.537s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup' for CMake config files
+[1.537s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_bringup', 'cmake_prefix_path')
+[1.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.ps1'
+[1.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.dsv'
+[1.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_bringup/share/quadruped_bringup/hook/cmake_prefix_path.sh'
+[1.540s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/bin'
+[1.541s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/lib/pkgconfig/quadruped_bringup.pc'
+[1.541s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/lib/python3.12/site-packages'
+[1.541s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_bringup/bin'
+[1.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.ps1'
+[1.543s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.dsv'
+[1.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.sh'
+[1.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.bash'
+[1.546s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_bringup/share/quadruped_bringup/package.zsh'
+[1.547s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_bringup/share/colcon-core/packages/quadruped_bringup)
+[1.548s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ws/src/rmw_zenoh/rmw_zenoh_cpp' with build type 'ament_cmake'
+[1.548s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ws/src/rmw_zenoh/rmw_zenoh_cpp'
+[1.549s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.549s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_hardware -- -j8 -l8
+[1.560s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_hardware
+[1.573s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_sim -- -j8 -l8
+[1.580s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_urdf -- -j8 -l8
+[1.608s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_utils -- -j8 -l8
+[1.628s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/rl12dof_urdf_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/rl12dof_urdf_description -- -j8 -l8
+[1.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/rmw_zenoh_cpp': AMENT_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ws/install/zenoh_cpp_vendor/opt/zenoh_cpp_vendor/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ws/build/rmw_zenoh_cpp -- -j8 -l8
+[1.651s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_hardware)
+[1.651s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware' for CMake module files
+[1.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_hardware
+[1.654s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware' for CMake config files
+[1.654s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_hardware', 'cmake_prefix_path')
+[1.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.ps1'
+[1.656s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.dsv'
+[1.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.sh'
+[1.658s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib'
+[1.658s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_hardware', 'ld_library_path_lib')
+[1.659s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.ps1'
+[1.661s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.dsv'
+[1.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.sh'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/bin'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib/pkgconfig/quadruped_hardware.pc'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib/python3.12/site-packages'
+[1.667s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/bin'
+[1.668s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.ps1'
+[1.671s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.dsv'
+[1.686s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.sh'
+[1.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.bash'
+[1.692s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.zsh'
+[1.694s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_hardware/share/colcon-core/packages/quadruped_hardware)
+[1.699s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_hardware)
+[1.699s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware' for CMake module files
+[1.701s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware' for CMake config files
+[1.701s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_hardware', 'cmake_prefix_path')
+[1.701s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.ps1'
+[1.702s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.dsv'
+[1.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/cmake_prefix_path.sh'
+[1.704s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib'
+[1.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_hardware', 'ld_library_path_lib')
+[1.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.ps1'
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.dsv'
+[1.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_hardware/share/quadruped_hardware/hook/ld_library_path_lib.sh'
+[1.707s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/bin'
+[1.708s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib/pkgconfig/quadruped_hardware.pc'
+[1.708s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/lib/python3.12/site-packages'
+[1.709s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_hardware/bin'
+[1.709s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.ps1'
+[1.710s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.dsv'
+[1.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.sh'
+[1.712s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.bash'
+[1.713s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_hardware/share/quadruped_hardware/package.zsh'
+[1.714s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_hardware/share/colcon-core/packages/quadruped_hardware)
+[1.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_sim -- -j8 -l8
+[1.726s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_sim
+[1.749s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_urdf -- -j8 -l8
+[1.750s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_urdf
+[1.766s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_sim)
+[1.766s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim' for CMake module files
+[1.767s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim' for CMake config files
+[1.768s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_sim', 'cmake_prefix_path')
+[1.768s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.ps1'
+[1.769s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.dsv'
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.sh'
+[1.771s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/bin'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/lib/pkgconfig/quadruped_sim.pc'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/lib/python3.12/site-packages'
+[1.773s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/bin'
+[1.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.ps1'
+[1.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_sim
+[1.774s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_sim/share/quadruped_sim/package.dsv'
+[1.775s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.sh'
+[1.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.bash'
+[1.777s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.zsh'
+[1.778s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_sim/share/colcon-core/packages/quadruped_sim)
+[1.779s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_sim)
+[1.779s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim' for CMake module files
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim' for CMake config files
+[1.780s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_sim', 'cmake_prefix_path')
+[1.780s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.ps1'
+[1.781s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.dsv'
+[1.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_sim/share/quadruped_sim/hook/cmake_prefix_path.sh'
+[1.784s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/bin'
+[1.784s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/lib/pkgconfig/quadruped_sim.pc'
+[1.785s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/lib/python3.12/site-packages'
+[1.785s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_sim/bin'
+[1.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.ps1'
+[1.787s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_sim/share/quadruped_sim/package.dsv'
+[1.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.sh'
+[1.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.bash'
+[1.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_sim/share/quadruped_sim/package.zsh'
+[1.810s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_sim/share/colcon-core/packages/quadruped_sim)
+[1.812s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_urdf)
+[1.812s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_urdf
+[1.813s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf' for CMake module files
+[1.814s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf' for CMake config files
+[1.814s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_urdf', 'cmake_prefix_path')
+[1.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.ps1'
+[1.815s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.dsv'
+[1.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.sh'
+[1.817s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/bin'
+[1.817s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/lib/pkgconfig/quadruped_urdf.pc'
+[1.818s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/lib/python3.12/site-packages'
+[1.818s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/bin'
+[1.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.ps1'
+[1.820s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.dsv'
+[1.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.sh'
+[1.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.bash'
+[1.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.zsh'
+[1.823s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_urdf/share/colcon-core/packages/quadruped_urdf)
+[1.824s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_urdf)
+[1.824s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf' for CMake module files
+[1.825s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf' for CMake config files
+[1.825s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_urdf', 'cmake_prefix_path')
+[1.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.ps1'
+[1.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.dsv'
+[1.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_urdf/share/quadruped_urdf/hook/cmake_prefix_path.sh'
+[1.832s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/bin'
+[1.832s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/lib/pkgconfig/quadruped_urdf.pc'
+[1.832s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/lib/python3.12/site-packages'
+[1.833s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_urdf/bin'
+[1.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.ps1'
+[1.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.dsv'
+[1.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.sh'
+[1.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.bash'
+[1.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_urdf/share/quadruped_urdf/package.zsh'
+[1.838s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_urdf/share/colcon-core/packages/quadruped_urdf)
+[1.841s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/rl12dof_urdf_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/rl12dof_urdf_description -- -j8 -l8
+[1.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/rl12dof_urdf_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/rl12dof_urdf_description
+[1.892s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rl12dof_urdf_description)
+[1.892s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description' for CMake module files
+[1.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/rl12dof_urdf_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/rl12dof_urdf_description
+[1.894s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description' for CMake config files
+[1.895s] Level 1:colcon.colcon_core.shell:create_environment_hook('rl12dof_urdf_description', 'cmake_prefix_path')
+[1.895s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.ps1'
+[1.896s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.dsv'
+[1.897s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.sh'
+[1.898s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib'
+[1.898s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/bin'
+[1.898s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib/pkgconfig/rl12dof_urdf_description.pc'
+[1.899s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib/python3.12/site-packages'
+[1.899s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/bin'
+[1.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.ps1'
+[1.901s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.dsv'
+[1.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.sh'
+[1.903s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.bash'
+[1.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.zsh'
+[1.904s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/rl12dof_urdf_description/share/colcon-core/packages/rl12dof_urdf_description)
+[1.906s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rl12dof_urdf_description)
+[1.906s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description' for CMake module files
+[1.908s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description' for CMake config files
+[1.908s] Level 1:colcon.colcon_core.shell:create_environment_hook('rl12dof_urdf_description', 'cmake_prefix_path')
+[1.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.ps1'
+[1.909s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.dsv'
+[1.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/hook/cmake_prefix_path.sh'
+[1.911s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib'
+[1.912s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/bin'
+[1.912s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib/pkgconfig/rl12dof_urdf_description.pc'
+[1.912s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/lib/python3.12/site-packages'
+[1.912s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rl12dof_urdf_description/bin'
+[1.913s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.ps1'
+[1.914s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.dsv'
+[1.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.sh'
+[1.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.bash'
+[1.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rl12dof_urdf_description/share/rl12dof_urdf_description/package.zsh'
+[1.918s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/rl12dof_urdf_description/share/colcon-core/packages/rl12dof_urdf_description)
+[1.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_utils -- -j8 -l8
+[1.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_utils
+[1.950s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/rmw_zenoh_cpp' returned '0': AMENT_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ws/install/zenoh_cpp_vendor/opt/zenoh_cpp_vendor/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ws/build/rmw_zenoh_cpp -- -j8 -l8
+[1.952s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/rmw_zenoh_cpp': AMENT_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ws/install/zenoh_cpp_vendor/opt/zenoh_cpp_vendor/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ws/build/rmw_zenoh_cpp
+[1.974s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_utils)
+[1.974s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils' for CMake module files
+[1.976s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils' for CMake config files
+[1.977s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_utils', 'cmake_prefix_path')
+[1.977s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.ps1'
+[1.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_utils
+[1.986s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.dsv'
+[1.987s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.sh'
+[1.988s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib'
+[1.989s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_utils', 'ld_library_path_lib')
+[1.989s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.ps1'
+[1.990s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.dsv'
+[1.991s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.sh'
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/bin'
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib/pkgconfig/quadruped_utils.pc'
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib/python3.12/site-packages'
+[1.993s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/bin'
+[1.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.ps1'
+[1.994s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/package.dsv'
+[1.996s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.sh'
+[1.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.bash'
+[1.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.zsh'
+[1.999s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_utils/share/colcon-core/packages/quadruped_utils)
+[2.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_utils)
+[2.000s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils' for CMake module files
+[2.001s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils' for CMake config files
+[2.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_utils', 'cmake_prefix_path')
+[2.002s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.ps1'
+[2.003s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.dsv'
+[2.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/cmake_prefix_path.sh'
+[2.005s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib'
+[2.005s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_utils', 'ld_library_path_lib')
+[2.006s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.ps1'
+[2.007s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.dsv'
+[2.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_utils/share/quadruped_utils/hook/ld_library_path_lib.sh'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/bin'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib/pkgconfig/quadruped_utils.pc'
+[2.009s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/lib/python3.12/site-packages'
+[2.009s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_utils/bin'
+[2.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.ps1'
+[2.011s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_utils/share/quadruped_utils/package.dsv'
+[2.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.sh'
+[2.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.bash'
+[2.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_utils/share/quadruped_utils/package.zsh'
+[2.015s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_utils/share/colcon-core/packages/quadruped_utils)
+[2.017s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmw_zenoh_cpp)
+[2.017s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/rmw_zenoh_cpp' returned '0': AMENT_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ws/install/zenoh_cpp_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ws/install/zenoh_cpp_vendor/opt/zenoh_cpp_vendor/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ws/build/rmw_zenoh_cpp
+[2.018s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp' for CMake module files
+[2.023s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp' for CMake config files
+[2.023s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmw_zenoh_cpp', 'cmake_prefix_path')
+[2.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.ps1'
+[2.025s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.dsv'
+[2.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.sh'
+[2.027s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib'
+[2.027s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmw_zenoh_cpp', 'ld_library_path_lib')
+[2.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.ps1'
+[2.033s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.dsv'
+[2.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.sh'
+[2.035s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/bin'
+[2.035s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib/pkgconfig/rmw_zenoh_cpp.pc'
+[2.036s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib/python3.12/site-packages'
+[2.036s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/bin'
+[2.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.ps1'
+[2.039s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.dsv'
+[2.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.sh'
+[2.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.bash'
+[2.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.zsh'
+[2.043s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/rmw_zenoh_cpp/share/colcon-core/packages/rmw_zenoh_cpp)
+[2.044s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmw_zenoh_cpp)
+[2.044s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp' for CMake module files
+[2.045s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp' for CMake config files
+[2.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmw_zenoh_cpp', 'cmake_prefix_path')
+[2.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.ps1'
+[2.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.dsv'
+[2.047s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/cmake_prefix_path.sh'
+[2.049s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib'
+[2.049s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmw_zenoh_cpp', 'ld_library_path_lib')
+[2.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.ps1'
+[2.050s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.dsv'
+[2.051s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/hook/ld_library_path_lib.sh'
+[2.057s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/bin'
+[2.058s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib/pkgconfig/rmw_zenoh_cpp.pc'
+[2.058s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/lib/python3.12/site-packages'
+[2.058s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/rmw_zenoh_cpp/bin'
+[2.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.ps1'
+[2.060s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.dsv'
+[2.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.sh'
+[2.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.bash'
+[2.064s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/package.zsh'
+[2.064s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/rmw_zenoh_cpp/share/colcon-core/packages/rmw_zenoh_cpp)
+[2.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ws/build/quadruped_msgs -- -j8 -l8
+[2.338s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/build/quadruped_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_msgs
+[2.470s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_msgs)
+[2.471s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs' for CMake module files
+[2.473s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs' for CMake config files
+[2.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'cmake_prefix_path')
+[2.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.ps1'
+[2.476s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/build/quadruped_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ws/build/quadruped_msgs
+[2.476s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.dsv'
+[2.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.sh'
+[2.478s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib'
+[2.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'ld_library_path_lib')
+[2.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.ps1'
+[2.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.dsv'
+[2.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.sh'
+[2.482s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/bin'
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib/pkgconfig/quadruped_msgs.pc'
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib/python3.12/site-packages'
+[2.483s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'pythonpath')
+[2.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.ps1'
+[2.485s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.dsv'
+[2.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.sh'
+[2.488s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/bin'
+[2.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.ps1'
+[2.490s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.dsv'
+[2.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.sh'
+[2.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.bash'
+[2.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.zsh'
+[2.493s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_msgs/share/colcon-core/packages/quadruped_msgs)
+[2.495s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadruped_msgs)
+[2.496s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs' for CMake module files
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs' for CMake config files
+[2.497s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'cmake_prefix_path')
+[2.498s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.ps1'
+[2.499s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.dsv'
+[2.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/cmake_prefix_path.sh'
+[2.501s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib'
+[2.502s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'ld_library_path_lib')
+[2.502s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.ps1'
+[2.503s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.dsv'
+[2.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/ld_library_path_lib.sh'
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/bin'
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib/pkgconfig/quadruped_msgs.pc'
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/lib/python3.12/site-packages'
+[2.506s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadruped_msgs', 'pythonpath')
+[2.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.ps1'
+[2.507s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.dsv'
+[2.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/quadruped_msgs/share/quadruped_msgs/hook/pythonpath.sh'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/quadruped_msgs/bin'
+[2.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.ps1'
+[2.510s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.dsv'
+[2.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.sh'
+[2.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.bash'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/quadruped_msgs/share/quadruped_msgs/package.zsh'
+[2.513s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/quadruped_msgs/share/colcon-core/packages/quadruped_msgs)
+[3.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ws/src/py_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ws/install/py_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/ws/build/py_pubsub/build install --record /home/ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[4.319s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub' for CMake module files
+[4.324s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub' for CMake config files
+[4.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ws/src/py_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ws/install/py_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/ws/build/py_pubsub/build install --record /home/ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[4.325s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub/lib'
+[4.325s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub/bin'
+[4.325s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub/lib/pkgconfig/py_pubsub.pc'
+[4.326s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub/lib/python3.12/site-packages'
+[4.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'pythonpath')
+[4.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.ps1'
+[4.328s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.dsv'
+[4.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.sh'
+[4.332s] Level 1:colcon.colcon_core.environment:checking '/home/ws/install/py_pubsub/bin'
+[4.332s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(py_pubsub)
+[4.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/py_pubsub/share/py_pubsub/package.ps1'
+[4.334s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ws/install/py_pubsub/share/py_pubsub/package.dsv'
+[4.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/py_pubsub/share/py_pubsub/package.sh'
+[4.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/py_pubsub/share/py_pubsub/package.bash'
+[4.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/ws/install/py_pubsub/share/py_pubsub/package.zsh'
+[4.338s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ws/install/py_pubsub/share/colcon-core/packages/py_pubsub)
+[4.339s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.339s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.339s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.340s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.362s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[4.363s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.363s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.363s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.377s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[4.378s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.378s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ws/install/local_setup.ps1'
+[4.381s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ws/install/_local_setup_util_ps1.py'
+[4.384s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ws/install/setup.ps1'
+[4.388s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ws/install/local_setup.sh'
+[4.389s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ws/install/_local_setup_util_sh.py'
+[4.390s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ws/install/setup.sh'
+[4.392s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ws/install/local_setup.bash'
+[4.393s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ws/install/setup.bash'
+[4.397s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ws/install/local_setup.zsh'
+[4.399s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ws/install/setup.zsh'

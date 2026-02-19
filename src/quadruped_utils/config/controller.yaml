@@ -34,7 +34,7 @@ zero_joints_controller:
     kp: 0.0
     kd: 4.0
     velocity: 0.25
-    zeroed_kp: 0.0
+    zeroed_kp: 5.0
     zeroed_kd: 0.5
     joints:
       - link1_to_base
@@ -56,14 +56,14 @@ zero_joints_controller:
 static_joints_controller:
   ros__parameters:
     type: quadruped_utils/StaticJointsController
-    kp: [10.0, 10.0, 10.0]
-    kd: [1.0, 1.0, 1.0]
+    kp: [10.0, 15.0, 50.0]
+    kd: [0.2, 0.5, 1.0]
     joints:
       - link1_to_base
       - link2_to_link1
       - link3_to_link2
     
-    positions: [0.0, 0.35, 1.92]
+    positions: [0.0, 0.35, 1.70]
     velocities: [0.0, 0.0, 0.0]
     command_interfaces:
       - position
