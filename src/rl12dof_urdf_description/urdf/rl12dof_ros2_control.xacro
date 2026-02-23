@@ -4,7 +4,7 @@
 
 
   <!-- HIP MOTOR -->
-  <ros2_control name="hip_roll" type="system">
+  <!-- <ros2_control name="hip_roll" type="system">
     <hardware>
       <plugin>quadruped_hardware/CANMotor</plugin>
 
@@ -36,7 +36,7 @@
       <state_interface name="m_state"/>
       <state_interface name="flip"/>
     </joint>
-  </ros2_control>
+  </ros2_control> -->
 
 
   <!-- THIGH MOTOR -->
