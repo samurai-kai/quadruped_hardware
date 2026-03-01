@@ -4,7 +4,7 @@
 
 
   <!-- HIP MOTOR -->
-  <ros2_control name="hip_roll" type="system">
+  <!-- <ros2_control name="hip_roll" type="system">
     <hardware>
       <plugin>quadruped_hardware/CANMotor</plugin>
 
@@ -36,7 +36,7 @@
       <state_interface name="m_state"/>
       <state_interface name="flip"/>
     </joint>
-  </ros2_control>
+  </ros2_control> -->
 
 
   <!-- THIGH MOTOR -->
@@ -46,15 +46,15 @@
 
       <param name="joint_name">link2_to_link1</param>
       <param name="can_bus">can0</param>
-      <param name="can_id">19</param>
+      <param name="can_id">21</param>
 
       <param name="flip">true</param>
       <param name="effort_limit">12.0</param>
       <param name="command_type">radian</param>
       <param name="frequency">50.0</param>
       <param name="zero_position_offset">0.0</param>
-      <param name="min_position_limit">-1.04</param>
-      <param name="max_position_limit">1.04</param>
+      <param name="min_position_limit">-6.28</param>
+      <param name="max_position_limit">6.28</param>
     </hardware>
 
     <joint name="link2_to_link1">
@@ -82,15 +82,15 @@
 
       <param name="joint_name">link3_to_link2</param>
       <param name="can_bus">can0</param>
-      <param name="can_id">20</param>
+      <param name="can_id">22</param>
 
       <param name="flip">true</param>
       <param name="effort_limit">12.0</param>
       <param name="command_type">radian</param>
       <param name="frequency">50.0</param>
       <param name="zero_position_offset">0.0</param>
-      <param name="min_position_limit">-1.57</param>
-      <param name="max_position_limit">2.35</param>
+      <param name="min_position_limit">-6.28</param>
+      <param name="max_position_limit">6.28</param>
     </hardware>
 
     <joint name="link3_to_link2">

@@ -256,7 +256,7 @@
     </link>
 
     <!-- Joints (3 actuated + fixed ones) -->
-    <joint name="link1_to_base" type="continuous">
+    <joint name="link1_to_base" type="fixed">
       <origin xyz="0.0 0.0 0.007807" rpy="0 0 0"/>
       <parent link="base_link"/>
       <child link="Hip_Link_v28_1"/>

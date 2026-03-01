@@ -18,7 +18,6 @@ joint_group_position_controller:
   ros__parameters:
     type: position_controllers/JointGroupPositionController
     joints:
-      - link1_to_base
       - link2_to_link1
       - link3_to_link2
     command_interfaces:
@@ -37,10 +36,9 @@ zero_joints_controller:
     zeroed_kp: 5.0
     zeroed_kd: 0.5
     joints:
-      - link1_to_base
       - link2_to_link1
       - link3_to_link2
-    zero_direction: [-1.0, 1.0, 1.0]
+    zero_direction: [1.0, 1.0]
     command_interfaces:
       - position
       - velocity
@@ -56,15 +54,14 @@ zero_joints_controller:
 static_joints_controller:
   ros__parameters:
     type: quadruped_utils/StaticJointsController
-    kp: [10.0, 15.0, 50.0]
-    kd: [0.2, 0.5, 1.0]
+    kp: [15.0, 50.0]
+    kd: [0.5, 1.0]
     joints:
-      - link1_to_base
       - link2_to_link1
       - link3_to_link2
     
-    positions: [0.0, 0.35, 1.70]
-    velocities: [0.0, 0.0, 0.0]
+    positions: [0.0, 0.0]
+    velocities: [0.0, 0.0]
     command_interfaces:
       - position
       - velocity

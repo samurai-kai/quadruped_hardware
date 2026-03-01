@@ -8,8 +8,8 @@ FKTestNode:
 
     joint_sequence_flat:
       - 0.0
-      - 0.35
-      - 1.92
+      - 45.0
+      
 
 
 

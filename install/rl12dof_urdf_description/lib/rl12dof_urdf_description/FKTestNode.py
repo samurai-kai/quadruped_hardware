@@ -14,7 +14,6 @@ class FKTestNode(Node):
         # Parameters
         # -----------------------------
         self.declare_parameter('joint_names', [
-            'link1_to_base',
             'link2_to_link1',
             'link3_to_link2'
         ])
